@@ -1,15 +1,21 @@
-# Mercado Vecino - Marketplace Hito 1
+# Mercado Vecino - Marketplace
 
-Proyecto de marketplace para cumplir el **Hito 1 - Diseño y prototipo**. Incluye prototipo web, navegación pública/privada, documentación de dependencias, diseño relacional de base de datos, SQL y contrato API REST.
+Proyecto de marketplace para los hitos de Desafío Latam. Incluye documentación de diseño, base de datos, contrato API REST, backend Express y frontend React.
 
 ## Estructura de carpetas
 
 ```text
 marketplace-hito1/
   frontend/
+    package.json
     index.html
-    styles.css
-    app.js
+    src/
+      main.jsx
+      App.jsx
+      context/
+      components/
+      pages/
+      services/
   backend/
     package.json
     src/
@@ -25,6 +31,7 @@ marketplace-hito1/
     03-dependencias.md
     04-base-datos.md
     05-contrato-api.md
+    06-hito-2-frontend.md
 ```
 
 ## Ejecutar Frontend
@@ -41,7 +48,15 @@ Luego abre:
 http://localhost:5173
 ```
 
-Para simular vistas privadas, usa el botón **Ingresar demo** en la pantalla de inicio de sesión. El frontend guarda el usuario en `localStorage`, tal como solicita la guía.
+Tambien puedes ejecutar directamente:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Para simular vistas privadas, usa el boton **Ingresar demo** en la pantalla de inicio de sesion. El frontend usa React Router, Context API, hooks y `localStorage` para persistencia del prototipo.
 
 ## Ejecutar Backend
 
@@ -83,11 +98,22 @@ database/seed.sql
 
 ## Entregables de la rúbrica
 
+### Hito 1
+
 - Boceto de vistas: `docs/01-boceto-vistas.md` y prototipo en `frontend/`.
 - Navegación pública/privada: `docs/02-navegacion.md`.
 - Dependencias frontend/backend: `docs/03-dependencias.md`.
 - Tablas, atributos y relaciones: `docs/04-base-datos.md` y `database/schema.sql`.
 - Contrato API REST con request/response: `docs/05-contrato-api.md`.
+
+### Hito 2
+
+- Proyecto React/Vite con dependencias: `frontend/package.json`.
+- React Router con rutas publicas, privadas, `Link` y redireccion programatica: `frontend/src/App.jsx`.
+- Componentes reutilizables con props y renderizacion dinamica: `frontend/src/components/`.
+- Hooks para estado y reactividad: paginas, componentes y contexto.
+- Context API para estado global: `frontend/src/context/MarketplaceContext.jsx`.
+- Detalle explicito: `docs/06-hito-2-frontend.md`.
 
 ## Funcionalidades Del Prototipo
 
